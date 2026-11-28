@@ -1,262 +1,289 @@
 
-<div class="void-universe">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEAM VOID — Rebuilding the Council</title>
 
 <style>
-.void-universe{
-  max-width:850px;
-  margin:auto;
-  padding:16px;
-  box-sizing:border-box;
-  position:relative;
-  overflow:hidden;
-  background:radial-gradient(ellipse at 50% 0%,#281342 0%,#10091b 45%,#07050d 100%);
-  color:#eee7ff;
-  font-family:Arial,sans-serif;
-  border:1px solid #8152b3;
-  border-radius:16px;
-  box-shadow:0 0 25px rgba(143,83,207,.22);
-}
-.void-universe *{box-sizing:border-box}
-.void-universe h2{color:#d3afff}
-.void-universe p{line-height:1.85}
+*{box-sizing:border-box}
 
-.void-stars{
-  position:absolute;
-  inset:0;
-  pointer-events:none;
-  opacity:.45;
-  background-image:
-    radial-gradient(2px 2px at 15% 20%,#fff,transparent),
-    radial-gradient(2px 2px at 80% 10%,#c99aff,transparent),
-    radial-gradient(1.5px 1.5px at 45% 45%,#fff,transparent),
-    radial-gradient(2px 2px at 90% 65%,#c99aff,transparent),
-    radial-gradient(1px 1px at 25% 80%,#fff,transparent);
-  background-size:180px 180px;
-  animation:stars 18s linear infinite;
+body{
+  margin:0;
+  padding:12px;
+  background:#080611;
+  color:#f5efff;
+  font-family:Arial,Helvetica,sans-serif;
 }
-@keyframes stars{
-  from{background-position:0 0}
-  to{background-position:180px 360px}
+
+.void-universe{
+  width:100%;
+  max-width:850px;
+  margin:0 auto;
+  padding:20px;
+  overflow:hidden;
+  position:relative;
+  background:
+    radial-gradient(ellipse at top,#302047 0%,#171023 42%,#090711 100%);
+  border:2px solid #805bb0;
+  border-radius:18px;
+  box-shadow:0 0 28px #8c55c955;
 }
-.void-content{position:relative;z-index:1}
+
+.void-universe p{
+  font-size:18px;
+  line-height:1.9;
+  margin:14px 0;
+}
+
+.void-universe li{
+  font-size:17px;
+  line-height:1.9;
+  margin-bottom:12px;
+}
 
 .void-header{
   text-align:center;
-  padding:30px 12px;
-  border:1px solid #9361c5;
-  border-radius:13px;
-  background:radial-gradient(ellipse at top,#563078 0%,#26123e 42%,#10091e 100%);
-  box-shadow:inset 0 0 25px #60348a55,0 0 18px #7541a544;
+  padding:38px 16px;
+  border:2px solid #a77bd3;
+  border-radius:15px;
+  background:linear-gradient(145deg,#492b68,#251638 60%,#120d1d);
+  box-shadow:0 0 24px #9d68d455,inset 0 0 25px #b98aff22;
 }
+
 .void-kicker{
-  color:#c7a3f2;
-  font-size:10px;
+  color:#d9c0f5;
+  font-size:12px;
   letter-spacing:4px;
+  line-height:1.8;
 }
+
 .void-title{
-  font-size:36px;
-  color:#ead5ff;
+  color:#fff2ff;
+  font-size:clamp(32px,7vw,48px);
   letter-spacing:3px;
-  margin:13px 0;
-  text-shadow:0 0 18px #bd8aff;
+  margin:18px 0;
+  text-shadow:0 0 18px #c28aff;
 }
+
 .void-subtitle{
-  color:#fff;
-  font-size:20px;
-  letter-spacing:1px;
+  color:#ffffff;
+  font-size:clamp(20px,4vw,26px);
+  font-weight:bold;
 }
+
 .void-line{
-  height:1px;
-  background:linear-gradient(90deg,transparent,#b58aff,transparent);
-  margin:18px auto;
+  height:2px;
   width:75%;
+  margin:24px auto;
+  background:linear-gradient(90deg,transparent,#d3a5ff,transparent);
 }
+
 .void-tagline{
-  color:#d4b5f4;
-  font-size:11px;
+  color:#e2caff;
+  font-size:13px;
   letter-spacing:2px;
+  line-height:1.8;
+}
+
+.void-intro{
+  padding:18px 5px;
 }
 
 .void-section{
-  margin-top:22px;
-  padding:17px;
-  border:1px solid #533875;
-  border-radius:11px;
-  background:linear-gradient(145deg,#1b102b,#100a1b);
+  margin-top:25px;
+  padding:22px;
+  background:linear-gradient(145deg,#21152f,#130e1d);
+  border:1px solid #76529d;
+  border-radius:13px;
+  box-shadow:0 5px 18px #00000044;
 }
+
 .void-heading{
-  font-size:19px;
+  color:#e2c5ff;
+  font-size:23px;
+  line-height:1.5;
   letter-spacing:1px;
-  margin:0 0 13px;
-  color:#d8b8ff;
+  margin:0 0 18px;
 }
-.void-intro{padding:5px 3px}
+
+.void-small{
+  color:#cbb8df;
+  font-size:15px;
+  line-height:1.8;
+}
 
 .void-role{
-  margin:12px 0;
-  padding:14px;
-  border-radius:9px;
-  background:linear-gradient(110deg,#29183c,#171024);
-  border:1px solid #69458d;
-  border-left:3px solid #b58aff;
-  transition:transform .2s,border-color .2s,box-shadow .2s;
+  margin:18px 0;
+  padding:20px;
+  background:linear-gradient(110deg,#30203f,#1b1328);
+  border:1px solid #79549e;
+  border-left:5px solid #bd91ee;
+  border-radius:11px;
 }
-.void-role:hover{
-  transform:translateY(-2px);
-  border-color:#c18cff;
-  box-shadow:0 0 15px #8951bd44;
-}
+
 .void-role h3{
-  font-size:14px;
-  color:#e5ceff;
-  margin:2px 0 12px;
-  letter-spacing:.4px;
+  color:#f0ddff;
+  font-size:18px;
+  line-height:1.5;
+  margin:0 0 16px;
 }
+
 .void-slots{
   display:flex;
   flex-direction:column;
+  gap:11px;
   align-items:flex-start;
-  gap:7px;
 }
-.void-slot{
-  width:75%;
-  max-width:340px;
-  min-height:40px;
-  padding:8px;
-  display:flex;
-  justify-content:center;
-  align-items:center;
-  text-align:center;
-  overflow-wrap:anywhere;
-  border:1px solid #9c70c7;
-  border-radius:6px;
-  background:linear-gradient(100deg,#10091d,#1e1230);
-  color:#e0c8ff;
-  font-size:21px;
-  font-weight:bold;
-  box-shadow:inset 0 0 10px #8c5bb322;
-}
-.void-filled{font-size:13px}
 
-.void-active-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:10px;
-}
-.void-active-card{
+.void-slot{
   width:100%;
-  min-width:0;
-  min-height:0;
-  height:auto;
-  padding:10px 7px;
+  max-width:480px;
+  min-height:58px;
+  padding:14px 12px;
   display:flex;
   justify-content:center;
   align-items:center;
   text-align:center;
-  line-height:1.25;
   overflow-wrap:anywhere;
-  word-break:break-word;
-  border:1px solid #9c70c7;
-  border-radius:8px;
-  background:linear-gradient(145deg,#25153a,#110a20);
-  color:#e8d6ff;
-  font-size:12px;
+  background:#130d20;
+  border:2px solid #a17ac4;
+  border-radius:9px;
+  color:#f0dcff;
+  font-size:25px;
   font-weight:bold;
-  transition:box-shadow .2s;
+  box-shadow:inset 0 0 12px #9c6bc522;
 }
-.void-active-card:hover{
-  box-shadow:0 0 14px #a36cdb66;
+
+.void-filled{
+  font-size:17px;
+}
+
+.void-active-name{
+  width:100%;
+  min-height:58px;
+  padding:15px 12px;
+  margin-bottom:11px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  overflow-wrap:anywhere;
+  background:linear-gradient(110deg,#281b39,#171022);
+  border:2px solid #a17ac4;
+  border-radius:9px;
+  color:#f1e4ff;
+  font-size:17px;
+  font-weight:bold;
+}
+
+.void-active-name:last-child{
+  margin-bottom:0;
+  font-size:25px;
 }
 
 .void-warning{
-  margin:16px 0 4px;
-  padding:17px 10px;
+  margin:24px 0 8px;
+  padding:23px 12px;
   text-align:center;
-  border:1px solid #b34d79;
-  border-radius:9px;
-  background:linear-gradient(110deg,#3a1025,#1c0b1b);
-  box-shadow:0 0 16px #a13a6844;
+  background:linear-gradient(110deg,#48182f,#281020);
+  border:2px solid #c06b91;
+  border-radius:11px;
+  box-shadow:0 0 18px #a13a6844;
 }
+
 .void-warning strong{
-  color:#ffbed7;
-  font-size:14px;
+  color:#ffd3e5;
+  font-size:17px;
+  line-height:1.7;
   letter-spacing:1.5px;
 }
 
 .void-club{
-  padding:17px 10px;
+  margin-top:15px;
+  padding:23px 12px;
   text-align:center;
-  border-radius:9px;
-  border:1px solid #76509d;
-  background:linear-gradient(110deg,#29183e,#130d20);
-  transition:transform .2s,box-shadow .2s;
+  background:linear-gradient(120deg,#30203f,#171020);
+  border:1px solid #916bb5;
+  border-radius:11px;
 }
-.void-club:hover{
-  transform:scale(1.012);
-  box-shadow:0 0 15px #a36cdb55;
-}
-.void-club h3{
-  font-size:17px;
-  color:#e6d1ff;
-  overflow-wrap:anywhere;
-  margin:9px 0 2px;
-}
+
 .void-club small{
-  color:#b999d9;
+  color:#cbb0e9;
+  font-size:12px;
   letter-spacing:2px;
-  font-size:9px;
+}
+
+.void-club h3{
+  color:#f0dcff;
+  font-size:21px;
+  line-height:1.5;
+  margin:12px 0 3px;
+  overflow-wrap:anywhere;
 }
 
 .void-deadline{
-  padding:17px 10px;
+  margin-top:20px;
+  padding:24px 12px;
   text-align:center;
-  border:1px solid #9568c0;
-  border-radius:9px;
-  background:linear-gradient(135deg,#29173e,#130b20);
+  background:linear-gradient(145deg,#30203f,#160f23);
+  border:2px solid #a17ac4;
+  border-radius:11px;
 }
+
 .void-date{
-  padding:13px 5px;
-  border-radius:8px;
-  background:#10091e;
-  border:1px solid #79549c;
+  color:#f0d8ff;
+  font-size:clamp(25px,6vw,34px);
+  line-height:1.5;
+  margin:14px 0;
 }
 
 .void-footer{
-  padding:23px 12px;
-  margin-top:22px;
+  margin-top:25px;
+  padding:30px 16px;
   text-align:center;
-  border:1px solid #9164bb;
-  border-radius:11px;
-  background:radial-gradient(ellipse at top,#39204e,#130b20);
-  box-shadow:0 0 18px #7541a533;
+  background:radial-gradient(ellipse at top,#45285c,#191025 75%);
+  border:2px solid #a17ac4;
+  border-radius:14px;
+  box-shadow:0 0 22px #7541a544;
 }
+
 .void-owner{
-  color:#ead5ff;
-  font-size:21px;
-  text-shadow:0 0 12px #b98aff;
+  color:#f1dcff;
+  font-size:27px;
+  line-height:1.5;
+  text-shadow:0 0 14px #bd8aff;
   overflow-wrap:anywhere;
 }
-.void-small{
-  color:#c1a9dc;
-  font-size:12px;
+
+@media(max-width:480px){
+  body{padding:5px}
+  .void-universe{padding:12px;border-radius:12px}
+  .void-header{padding:30px 10px}
+  .void-section{padding:17px}
+  .void-role{padding:16px}
+  .void-heading{font-size:21px}
+  .void-universe p{font-size:17px}
+  .void-universe li{font-size:16px}
 }
 
-@media(max-width:380px){
-  .void-title{font-size:28px}
-  .void-subtitle{font-size:17px}
-  .void-active-grid{grid-template-columns:1fr}
-  .void-universe{padding:10px}
-}
-@media(prefers-reduced-motion:reduce){
-  .void-stars{animation:none}
-  .void-role,.void-club,.void-active-card{transition:none}
+@media(prefers-reduced-motion:no-preference){
+  .void-role,.void-club{
+    transition:box-shadow .2s,border-color .2s;
+  }
+  .void-role:hover,.void-club:hover{
+    border-color:#d0a6ff;
+    box-shadow:0 0 17px #a36cdb55;
+  }
 }
 </style>
+</head>
 
-<div class="void-stars"></div>
-<div class="void-content">
+<body>
 
-  <!-- MAIN HEADER -->
+<div class="void-universe">
+
   <div class="void-header">
     <div class="void-kicker">THE NEXT CHAPTER BEGINS</div>
     <h1 class="void-title">♟ TEAM VOID</h1>
@@ -265,23 +292,19 @@
     <div class="void-tagline">UNITED BY MIND • GUIDED BY PURPOSE</div>
   </div>
 
-  <!-- INTRODUCTION -->
   <div class="void-intro">
     <h2 class="void-heading">01. THE REBUILDING</h2>
     <p>
       TEAM VOID is officially rebuilding its Council. We are restructuring our administration to create a more organised, active and responsible leadership team across all our clubs.
     </p>
     <p>
-      Every Super Admin MUST select at least ONE role from the list below and submit their name to <b style="color:#d7b5ff;">@Mid-KnightMare-25</b>.
+      Every Super Admin MUST select at least ONE role from the list below and submit their name to <b style="color:#e0c2ff;">@Mid-KnightMare-25</b>.
     </p>
   </div>
 
-  <!-- COUNCIL ROLES -->
   <div class="void-section">
     <h2 class="void-heading">02. COUNCIL ROLES</h2>
-    <p class="void-small">
-      Choose your preferred responsibility. Each box represents one available position.
-    </p>
+    <p class="void-small">Choose your preferred responsibility. Each box represents one available place.</p>
 
     <div class="void-role">
       <h3>OWNER — 1</h3>
@@ -321,138 +344,114 @@
 
     <div class="void-role">
       <h3>SUPER ACTIVE ADMINS — 3</h3>
-      <div class="void-active-grid">
-        <div class="void-active-card">
-          THE_BLOOD_MOON_KING_369
-        </div>
-        <div class="void-active-card">
-          ItzzClassy
-        </div>
-        <div class="void-active-card">
-          ?
-        </div>
-      </div>
+      <div class="void-active-name">THE_BLOOD_MOON_KING_369</div>
+      <div class="void-active-name">ItzzClassy</div>
+      <div class="void-active-name">?</div>
     </div>
 
     <div class="void-role">
-      <h3>HELPING OWNER & CO-OWNER — 1</h3>
+      <h3>HELPING OWNER &amp; CO-OWNER — 1</h3>
       <div class="void-slots">
         <div class="void-slot">?</div>
       </div>
     </div>
   </div>
 
-  <!-- NOTICE BELOW THE ENTIRE ROLES TABLE -->
   <div class="void-warning">
     <strong>✦ NO EXCEPTIONS WILL BE ACCEPTED. ✦</strong>
   </div>
 
-  <!-- ADMIN POLICY -->
   <div class="void-section">
     <h2 class="void-heading">03. ACTIVE ADMIN POLICY</h2>
     <p>
       All Admins are expected to remain active and fulfil their assigned responsibilities. Holding a position means accepting its duties, not simply holding a title.
     </p>
-    <ul style="line-height:2;padding-left:20px;">
+    <ul style="padding-left:23px;">
       <li>Failure to perform assigned responsibilities properly may result in demotion by the Owner and Co-Owner.</li>
       <li>Absence from the club for more than 2 days without providing a reason will result in demotion.</li>
       <li>Every administrator must contribute to the growth and organisation of TEAM VOID.</li>
     </ul>
   </div>
 
-  <!-- BREAK POLICY -->
-  <div class="void-section" style="border-color:#9164bb;">
-    <h2 class="void-heading" style="text-align:center;">04. FIVE-DAY BREAK POLICY</h2>
-    <p style="text-align:center;">
-      Everyone is allowed to take a break of ONLY <b style="color:#e5caff;">5 DAYS</b> from TEAM VOID till 2026.
+  <div class="void-section" style="text-align:center;">
+    <h2 class="void-heading">04. FIVE-DAY BREAK POLICY</h2>
+    <p>
+      Everyone is allowed to take a break of ONLY
+      <b style="color:#e5caff;">5 DAYS</b> from TEAM VOID till 2026.
     </p>
-    <p class="void-small" style="text-align:center;">
+    <p class="void-small">
       Any absence beyond the permitted break must be communicated properly.
     </p>
   </div>
 
-  <!-- CLUB NETWORK -->
   <div class="void-section">
     <h2 class="void-heading">05. ONE COUNCIL. ALL CLUBS.</h2>
     <p>
       These roles and responsibilities will remain the SAME across all TEAM VOID clubs. The council structure will apply consistently throughout the entire organisation.
     </p>
 
-    <div style="display:flex;flex-direction:column;gap:12px;margin-top:17px;">
+    <div class="void-club">
+      <small>01 • THE MAIN COUNCIL</small>
+      <h3>♟ VOIDBOUND_COUNCIL</h3>
+    </div>
 
-      <div class="void-club">
-        <small>01 • THE MAIN COUNCIL</small>
-        <h3>♟ VOIDBOUND_COUNCIL</h3>
-      </div>
+    <div class="void-club">
+      <small>02 • THE ARENA</small>
+      <h3>⚔ VOIDBOUND_ARENA</h3>
+    </div>
 
-      <div class="void-club">
-        <small>02 • THE ARENA</small>
-        <h3>⚔ VOIDBOUND_ARENA</h3>
-      </div>
+    <div class="void-club">
+      <small>03 • THE MEOWS</small>
+      <h3>✦ VOIDBOUND_MEOWS</h3>
+    </div>
 
-      <div class="void-club">
-        <small>03 • THE MEOWS</small>
-        <h3>✦ VOIDBOUND_MEOWS</h3>
-      </div>
+    <div class="void-club">
+      <small>04 • THE SANCTUARY</small>
+      <h3>❖ VOIDBOUND_SANCTUARY</h3>
+    </div>
 
-      <div class="void-club">
-        <small>04 • THE SANCTUARY</small>
-        <h3>❖ VOIDBOUND_SANCTUARY</h3>
-      </div>
-
-      <div class="void-club">
-        <small>05 • THE COSMOS</small>
-        <h3>✧ VOIDBOUND_COSMOS</h3>
-      </div>
-
+    <div class="void-club">
+      <small>05 • THE COSMOS</small>
+      <h3>✧ VOIDBOUND_COSMOS</h3>
     </div>
   </div>
 
-  <!-- DEADLINE -->
-  <div class="void-section">
-    <h2 class="void-heading" style="text-align:center;">06. ROLE SELECTION DEADLINE</h2>
-    <p style="text-align:center;">
+  <div class="void-section" style="text-align:center;">
+    <h2 class="void-heading">06. ROLE SELECTION DEADLINE</h2>
+    <p>
       All Super Admins and Admins must submit their selected role and give their names to:
     </p>
-    <h3 style="color:#e5caff;text-align:center;">@Mid-KnightMare-25</h3>
+    <h3 style="color:#e5caff;font-size:22px;overflow-wrap:anywhere;">@Mid-KnightMare-25</h3>
 
     <div class="void-deadline">
-      <div class="void-small" style="letter-spacing:3px;">FINAL DEADLINE</div>
-      <h2 style="font-size:24px;margin:9px 0;">1 DECEMBER 2026</h2>
-      <div style="color:#c9a5ff;font-weight:bold;">GMT</div>
+      <div class="void-kicker">FINAL DEADLINE</div>
+      <h2 class="void-date">1 DECEMBER 2026</h2>
+      <div style="color:#d4b5ff;font-size:19px;font-weight:bold;">GMT</div>
     </div>
   </div>
 
-  <!-- OWNER SUPERVISION -->
   <div class="void-footer">
-
     <div class="void-kicker">UNDER THE SUPERVISION OF</div>
-
-    <h2 class="void-owner" style="margin:13px 0;">
-      VoidBound-Darsh
-    </h2>
-
-    <div class="void-small" style="letter-spacing:2px;">
+    <h2 class="void-owner">VoidBound-Darsh</h2>
+    <div style="color:#d2b8e9;font-size:14px;letter-spacing:2px;">
       OWNER • TEAM VOID
     </div>
 
     <div class="void-line"></div>
 
-    <h2 style="color:#e6d2ff;font-size:21px;">
+    <h2 style="color:#f0dcff;font-size:25px;line-height:1.5;">
       YOUR ROLE. YOUR RESPONSIBILITY.
     </h2>
 
     <p class="void-small">
-      The Council is being rebuilt. Every contribution matters.
-      Together, we build the next chapter of TEAM VOID.
+      The Council is being rebuilt. Every contribution matters. Together, we build the next chapter of TEAM VOID.
     </p>
 
-    <div style="margin-top:20px;color:#c5a4e8;font-size:11px;letter-spacing:3px;">
+    <div style="margin-top:25px;color:#d3b8ef;font-size:13px;letter-spacing:3px;">
       TEAM VOID • UNITED BY MIND
     </div>
-
   </div>
 
 </div>
-</div>
-
+</body>
+</html>
