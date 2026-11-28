@@ -306,67 +306,104 @@ body{
     <h2 class="void-heading">02. COUNCIL ROLES</h2>
     <p class="void-small">Choose your preferred responsibility. Each box represents one available place.</p>
 
-    <div class="void-role">
-      <h3>OWNER — 1</h3>
-      <div class="void-slots">
-        <div class="void-slot void-filled">VoidBound-Darsh</div>
-      </div>
-    </div>
+<!-- Auto-Fit Styling for Void Slots -->
+<style>
+  .void-slot {
+    white-space: nowrap !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    box-sizing: border-box !important;
+  }
+</style>
 
-    <div class="void-role">
-      <h3>CO-OWNER — 1</h3>
-      <div class="void-slots">
-        <div class="void-slot void-filled">Mid-KnightMare-25</div>
-      </div>
-    </div>
+<!-- Role Cards Section -->
+<div class="void-role">
+  <h3>OWNER — 1</h3>
+  <div class="void-slots">
+    <div class="void-slot void-filled">VoidBound-Darsh</div>
+  </div>
+</div>
 
-    <div class="void-role">
-      <h3>ORGANISING TOURNAMENTS — 1</h3>
-      <div class="void-slots">
-        <div class="void-slot">?</div>
-      </div>
-    </div>
+<div class="void-role">
+  <h3>CO-OWNER — 1</h3>
+  <div class="void-slots">
+    <div class="void-slot void-filled">Mid-KnightMare-25</div>
+  </div>
+</div>
 
-    <div class="void-role">
-      <h3>FORUM MANAGERS — 1</h3>
-      <div class="void-slots">
-        <div class="void-slot">Chesstig3r2014</div>
-      </div>
-    </div>
+<div class="void-role">
+  <h3>ORGANISING TOURNAMENTS — 1</h3>
+  <div class="void-slots">
+    <div class="void-slot">?</div>
+  </div>
+</div>
 
-    <div class="void-role">
-      <h3>INVITING MEMBERS — 2</h3>
-      <div class="void-slots">
-        <div class="void-slot">?</div>
-        <div class="void-slot">?</div>
-      </div>
-    </div>
+<div class="void-role">
+  <h3>FORUM MANAGERS — 1</h3>
+  <div class="void-slots">
+    <div class="void-slot">Chesstig3r2014</div>
+  </div>
+</div>
 
-    <div class="void-role">
-  <h3>SUPER ACTIVE ADMINS - 3</h3>
+<div class="void-role">
+  <h3>INVITING MEMBERS — 2</h3>
+  <div class="void-slots">
+    <div class="void-slot">?</div>
+    <div class="void-slot">?</div>
+  </div>
+</div>
+
+<div class="void-role">
+  <h3>SUPER ACTIVE ADMINS — 3</h3>
   <div class="void-slots">
     <div class="void-slot">THE_BLOOD_MOON_KING_369</div>
     <div class="void-slot">ItzzClassy</div>
     <div class="void-slot">?</div>
   </div>
-    </div>
-    
+</div>
 
-    <div class="void-role">
-      <h3>GENERAL DIRECTOR — 2</h3>
-      <div class="void-slots">
-        <div class="void-slot">I_Love_Chess_fr</div>
-        <div class="void-slot">Navdeep S_45_18</div>
-      </div>
-    </div>
-
-    <div class="void-role">
-      <h3>COUNCIL IMPROVEMENT MANAGER — 1</h3>
-      <div class="void-slots">
-        <div class="void-slot">?</div>
-      </div>
-    </div>
+<div class="void-role">
+  <h3>GENERAL DIRECTOR — 2</h3>
+  <div class="void-slots">
+    <div class="void-slot">I_Love_Chess_fr</div>
+    <div class="void-slot">Navdeep S_45_18</div>
   </div>
+</div>
+
+<div class="void-role">
+  <h3>COUNCIL IMPROVEMENT MANAGER — 1</h3>
+  <div class="void-slots">
+    <div class="void-slot">?</div>
+  </div>
+</div>
+
+<!-- Auto-Fit Single-Line Script -->
+<script>
+  function fitVoidSlots() {
+    document.querySelectorAll('.void-slot').forEach(slot => {
+      let size = 18; // Default font size in pixels for short/normal names
+      slot.style.fontSize = size + 'px';
+
+      // Shrinks font by 0.5px until long names fit on a single line
+      while (slot.scrollWidth > slot.clientWidth && size > 8) {
+        size -= 0.5;
+        slot.style.fontSize = size + 'px';
+      }
+    });
+  }
+
+  // Runs immediately, after fonts load, and on screen resize
+  fitVoidSlots();
+  window.addEventListener('load', fitVoidSlots);
+  window.addEventListener('resize', fitVoidSlots);
+  if (document.fonts) {
+    document.fonts.ready.then(fitVoidSlots);
+  }
+</script>
+    
 
   <div class="void-warning">
     <strong>✦ NO EXCEPTIONS WILL BE ACCEPTED. ✦</strong>
